@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07061A">
+<title>개인정보처리방침 · Privacy Policy | 카피바라 우주 대작전 (Capybara Space Defense)</title>
+<meta name="description" content="카피바라 우주 대작전(Capybara Space Defense) 개인정보처리방침 / Privacy Policy. 개인정보를 수집하지 않는 무료 아케이드 게임입니다.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+<link rel="canonical" href="https://capybara-pi.github.io/privacy.html">
+<style>
+  :root{
+    color-scheme: dark;
+    --space:#07061A; --space2:#0E0B2A; --space3:#1A1446;
+    --yuzu:#FFC64D; --cyan:#5CE1FF; --leaf:#7FE0A6; --pink:#FF7CB2; --violet:#9C8CFF;
+    --ink:#F3EEFF; --dim:#C3BBE6; --faint:#8E85BC;
+    --line:rgba(156,140,255,.26);
+    --card:rgba(20,16,56,.72);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; min-height:100vh;
+    font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif;
+    line-height:1.7; color:var(--ink);
+    background:
+      radial-gradient(900px 480px at 12% -6%, rgba(92,225,255,.14), transparent 60%),
+      radial-gradient(760px 420px at 96% 8%, rgba(255,124,178,.12), transparent 60%),
+      radial-gradient(700px 520px at 50% 110%, rgba(255,198,77,.10), transparent 65%),
+      linear-gradient(180deg, #07061A 0%, #0C0A24 55%, #07061A 100%);
+    background-attachment:fixed;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:20px 16px 56px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+  .top-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:16px}
+  .top-nav a{color:var(--dim);text-decoration:none;font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:rgba(255,255,255,.04)}
+  .top-nav a:hover,.top-nav a:focus-visible{color:var(--yuzu);border-color:rgba(255,198,77,.55)}
+  .top-nav .doc-links{display:flex;gap:8px;flex-wrap:wrap}
+  .top-nav .doc-links a.active{color:#1A1446;background:linear-gradient(180deg,#FFD27A,#FFB43C);border-color:transparent;font-weight:700}
+  header.hero{
+    position:relative; overflow:hidden;
+    border:1px solid var(--line); border-radius:22px;
+    background:linear-gradient(145deg, rgba(26,20,70,.92), rgba(14,11,42,.92) 58%, rgba(26,20,70,.92));
+    box-shadow:0 14px 40px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.05);
+    padding:24px 22px 22px; margin-bottom:16px;
+  }
+  header.hero::after{
+    content:""; position:absolute; inset:0; pointer-events:none; opacity:.55;
+    background-image:
+      radial-gradient(1.5px 1.5px at 8% 20%, #fff, transparent 100%),
+      radial-gradient(1.5px 1.5px at 22% 72%, #FFE9A8, transparent 100%),
+      radial-gradient(2px 2px at 47% 12%, #5CE1FF, transparent 100%),
+      radial-gradient(1.5px 1.5px at 68% 82%, #fff, transparent 100%),
+      radial-gradient(1.5px 1.5px at 86% 30%, #FFD27A, transparent 100%),
+      radial-gradient(1.2px 1.2px at 93% 68%, #fff, transparent 100%),
+      radial-gradient(1.2px 1.2px at 35% 44%, #fff, transparent 100%);
+  }
+  .hero-inner{position:relative; z-index:1; display:flex; gap:16px; align-items:center; flex-wrap:wrap}
+  .hero-icon{width:68px;height:68px;border-radius:16px;border:1px solid var(--line);background:#0E0B2A;box-shadow:0 0 18px rgba(92,225,255,.18);flex:0 0 auto}
+  .hero-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin:0 0 4px}
+  .hero h1{font-size:clamp(21px,4.6vw,29px);line-height:1.3;margin:0 0 4px;color:#fff;font-weight:800}
+  .hero .sub{margin:0;color:var(--dim);font-size:14px}
+  .hero .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .badge{font-size:12px;line-height:1.4;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,198,77,.4);background:rgba(255,198,77,.10);color:#FFE2A6}
+  .badge.c{border-color:rgba(92,225,255,.4);background:rgba(92,225,255,.10);color:#BFF4FF}
+  .meta{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:8px 18px;
+    margin:0 0 18px; padding:14px 18px; border:1px solid var(--line); border-radius:16px;
+    background:var(--card); font-size:13.5px;
+  }
+  .meta div{display:flex; gap:8px; flex-wrap:wrap}
+  .meta dt{color:var(--faint); flex:0 0 auto; margin:0}
+  .meta dd{margin:0; color:var(--ink)}
+  .meta a{color:var(--cyan); text-decoration:none; border-bottom:1px dotted rgba(92,225,255,.5)}
+  .toc{border:1px solid var(--line); border-radius:16px; background:rgba(14,11,42,.6); padding:14px 18px; margin-bottom:18px}
+  .toc h2{font-size:14px;margin:0 0 8px;color:var(--yuzu);letter-spacing:.02em}
+  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:24px;font-size:13.5px}
+  .toc li{margin:2px 0;break-inside:avoid}
+  .toc a{color:var(--dim);text-decoration:none}
+  .toc a:hover{color:var(--cyan)}
+  @media (max-width:560px){ .toc ol{columns:1} }
+  section.card{
+    border:1px solid var(--line); border-radius:18px; background:var(--card);
+    padding:20px 20px 16px; margin:0 0 14px; scroll-margin-top:14px;
+    box-shadow:0 6px 22px rgba(0,0,0,.22);
+  }
+  section.card h2{
+    display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 10px;
+    font-size:17.5px; line-height:1.4; margin:0 0 12px; color:#fff; font-weight:800;
+  }
+  .num{
+    flex:0 0 auto; font-size:12px; font-weight:800; letter-spacing:.04em; color:#1A1446;
+    background:linear-gradient(180deg,#C8F7E1,#7FE0A6); border-radius:8px; padding:2px 8px; align-self:center;
+  }
+  .en-h{font-size:13px; font-weight:600; color:var(--cyan); opacity:.95}
+  .ko,.en{margin:0 0 10px; font-size:15px; letter-spacing:-.003em}
+  .ko::before,.en::before{
+    display:inline-block; font-size:10.5px; font-weight:800; letter-spacing:.06em;
+    border-radius:6px; padding:0 5px; margin-right:6px; vertical-align:1px; line-height:1.6;
+  }
+  .ko::before{content:"KO"; color:#0B2A1C; background:#7FE0A6}
+  .en::before{content:"EN"; color:#0A2B33; background:#5CE1FF}
+  .en{color:var(--dim); font-size:14px; line-height:1.65; padding-top:2px}
+  .ko:last-child,.en:last-child{margin-bottom:0}
+  .card ul{margin:8px 0 10px; padding-left:20px}
+  .card li{margin:4px 0; font-size:14.5px}
+  .card li .en{display:block; margin:2px 0 0; font-size:13.5px}
+  .note{
+    margin:12px 0 0; padding:11px 14px; border-radius:12px; font-size:13px; line-height:1.6;
+    border:1px dashed rgba(156,140,255,.4); background:rgba(156,140,255,.08); color:var(--dim);
+  }
+  a.link{color:var(--cyan)}
+  .contact-box{margin-top:6px; padding:14px 16px; border-radius:14px; background:rgba(92,225,255,.08); border:1px solid rgba(92,225,255,.32); font-size:15px; line-height:1.75}
+  .contact-box strong{color:#fff}
+  footer.foot{margin-top:26px; text-align:center; color:var(--faint); font-size:12.5px; line-height:1.8}
+  footer.foot a{color:var(--dim); text-decoration:none; border-bottom:1px dotted var(--faint)}
+  @media (max-width:480px){
+    .wrap{padding:14px 12px 44px}
+    header.hero{padding:20px 16px 18px}
+    section.card{padding:17px 15px 13px}
+    .ko,.en{font-size:14.5px}
+    .en{font-size:13.5px}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    .top-nav,.toc{display:none}
+    section.card,.meta,header.hero{background:#fff;border-color:#ccc;box-shadow:none}
+    .hero h1,section.card h2,.contact-box strong{color:#111}
+    .ko,.en,.en-h,.meta dd,.hero .sub{color:#222}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="top-nav" aria-label="문서 이동 / Document navigation">
+    <a href="./">← 카피바라 우주 대작전 <span lang="en">/ Game</span></a>
+    <div class="doc-links">
+      <a class="active" href="privacy.html" aria-current="page">개인정보처리방침 <span lang="en">Privacy</span></a>
+      <a href="terms.html">이용약관 <span lang="en">Terms</span></a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="hero-icon" src="icon-192.png" width="68" height="68" alt="카피바라 우주 대작전 앱 아이콘">
+      <div>
+        <p class="hero-eyebrow">Privacy Policy · 개인정보처리방침</p>
+        <h1>카피바라 우주 대작전 <span lang="en" style="font-weight:600;font-size:.72em;color:#C3BBE6">Capybara Space Defense</span></h1>
+        <p class="sub">무료 아케이드 게임 · Free arcade game · <a class="link" href="./">capybara-pi.github.io</a></p>
+        <div class="badges">
+          <span class="badge">회원가입·로그인 없음 · No sign-up</span>
+          <span class="badge c">개인정보 미수집 · No personal data collected</span>
+          <span class="badge">유료 결제 없음 · No payments</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <dl class="meta">
+    <div><dt>운영자 · Operator</dt><dd>Changgeun Song</dd></div>
+    <div><dt>문의 · Contact</dt><dd><a href="mailto:changgeunsong624@gmail.com">changgeunsong624@gmail.com</a></dd></div>
+    <div><dt>시행일 · Effective</dt><dd>2026-12-19</dd></div>
+    <div><dt>서비스 · Service</dt><dd><a href="https://capybara-pi.github.io/">capybara-pi.github.io</a></dd></div>
+  </dl>
+
+  <nav class="toc" aria-label="목차 / Contents">
+    <h2>목차 · Contents</h2>
+    <ol>
+      <li><a href="#s1">개요 <span lang="en">· Overview</span></a></li>
+      <li><a href="#s2">수집하지 않는 정보 <span lang="en">· No personal data</span></a></li>
+      <li><a href="#s3">기기에 저장되는 정보 <span lang="en">· Stored on device</span></a></li>
+      <li><a href="#s4">방문자 수·국가별 통계 <span lang="en">· Visitor stats</span></a></li>
+      <li><a href="#s5">제3자 서비스·외부 링크 <span lang="en">· Third parties</span></a></li>
+      <li><a href="#s6">아동 이용자 <span lang="en">· Children</span></a></li>
+      <li><a href="#s7">보안 <span lang="en">· Security</span></a></li>
+      <li><a href="#s8">이용자의 권리 <span lang="en">· Your rights</span></a></li>
+      <li><a href="#s9">방침 변경 <span lang="en">· Changes</span></a></li>
+      <li><a href="#s10">문의처 <span lang="en">· Contact</span></a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <section class="card" id="s1">
+      <h2><span class="num">01</span> 개요 <span class="en-h" lang="en">Overview</span></h2>
+      <p class="ko">본 개인정보처리방침은 무료 아케이드 게임 <strong>「카피바라 우주 대작전」(Capybara Space Defense, 이하 “본 앱”)</strong>이 이용자의 개인정보를 어떻게 다루는지 안내합니다. 본 앱은 운영자 <strong>Changgeun Song</strong>이 직접 만들어 제공하는 게임으로, 웹 브라우저와 파이 브라우저(Pi Browser)에서 무료로 즐길 수 있습니다.</p>
+      <p class="en" lang="en">This Privacy Policy explains how <strong>Capybara Space Defense</strong> (the “App”), a free arcade game developed and operated by <strong>Changgeun Song</strong>, handles user information. The App can be played for free in a web browser and in Pi Browser.</p>
+      <p class="ko">본 앱은 <strong>개인정보를 수집하지 않습니다.</strong> 회원가입도, 로그인도, 광고·추적 도구도 없습니다. 아래에서 그 원칙과 기기에 남는 정보를 자세히 설명합니다.</p>
+      <p class="en" lang="en">The App <strong>does not collect personal information.</strong> There is no account, no sign-in, and no advertising or tracking tool. The sections below describe this principle and the information that stays on your own device.</p>
+    </section>
+
+    <section class="card" id="s2">
+      <h2><span class="num">02</span> 수집하지 않는 정보 <span class="en-h" lang="en">Information We Do Not Collect</span></h2>
+      <p class="ko">본 앱은 회원가입·로그인·본인인증 절차가 없으며, 이름·이메일 주소·전화번호·주소·생년월일·결제 정보·연락처·사진 등 <strong>개인을 식별할 수 있는 정보를 일절 수집하지 않습니다.</strong> 행동 분석, 맞춤 광고, 추적 쿠키, 제3자 광고 SDK도 사용하지 않습니다.</p>
+      <p class="en" lang="en">The App has no registration, login, or identity verification, and <strong>does not collect any personally identifiable information</strong> such as your name, email address, phone number, home address, date of birth, payment details, contacts, or photos. It uses no behavioral analytics, targeted advertising, tracking cookies, or third-party ad SDKs.</p>
+      <p class="ko">본 앱은 현재 유료 결제 기능이 없으며, 카드번호·지갑 주소 등 결제 정보를 요구하지 않습니다.</p>
+      <p class="en" lang="en">The App currently has no paid features and never asks for card numbers, wallet addresses, or other payment information.</p>
+    </section>
+
+    <section class="card" id="s3">
+      <h2><span class="num">03</span> 기기에 저장되는 정보 <span class="en-h" lang="en">Information Stored on Your Device</span></h2>
+      <p class="ko">게임을 즐기기 위한 아래 정보는 <strong>이용자 기기의 브라우저 저장소(localStorage)에만</strong> 저장되며, 운영자의 서버로 전송되거나 운영자가 열람하지 않습니다.</p>
+      <p class="en" lang="en">The following information is stored <strong>only in your browser’s local storage (localStorage) on your own device</strong>. It is never sent to the operator’s server and the operator cannot see it.</p>
+      <ul>
+        <li>게임 점수·최고 기록·도달 스테이지·진행 상태, 보유 코인, 업그레이드·무기·로봇·연합국(가상 왕국) 설정
+          <span class="en" lang="en">Scores, best records, stage and progress, in-game coins, upgrades, weapons, robot allies, and alliance (virtual kingdom) settings</span></li>
+        <li>화면 언어, 음성 안내·소리 설정, 모험 이야기 시청 여부, 휴식·재도전 타이머
+          <span class="en" lang="en">Language, voice and sound settings, whether you have seen the story, and rest/retry timers</span></li>
+        <li>명예의 전당(이 기기 순위표)에 표시할 <strong>게임용 아이디(닉네임)</strong> — 이용자가 직접 정하는 영문 1~10자 + 숫자 4자리 형식의 별칭(예: <code>capy4821</code>)
+          <span class="en" lang="en">A <strong>game alias / nickname</strong> for the local Hall of Fame that you choose yourself (1–10 letters plus 4 digits, e.g. <code>capy4821</code>)</span></li>
+      </ul>
+      <p class="ko">이 정보는 현재 기기의 순위표 확인과 게임 진행을 위해서만 쓰입니다. 다른 기기와 자동으로 동기화되지 않으며, 브라우저의 사이트 데이터 삭제 기능으로 <strong>언제든 직접 지울 수 있습니다.</strong> 아이디는 실명이 아닌 게임용 별칭이므로 실제 이름·연락처 등을 입력하지 않기를 권합니다.</p>
+      <p class="en" lang="en">This information is used only to run the game and show the rankings on this device. It is not synced to other devices, and you can delete it at any time by clearing site data in your browser. The ID is a game alias, not a real name, so please do not enter your real name or contact details.</p>
+      <p class="note">💡 명예의 전당과 내 아이디는 <strong>이 기기 안에서만</strong> 확인하는 로컬 기록입니다. (Currently rankings and IDs are local to each device only.)</p>
+    </section>
+
+    <section class="card" id="s4">
+      <h2><span class="num">04</span> 방문자 수 및 국가별 통계 <span class="en-h" lang="en">Visitor Counts and Country Statistics</span></h2>
+      <p class="ko">본 앱은 얼마나 많은 사람이 찾아오는지 알기 위해 <strong>익명 방문 횟수</strong>만 셉니다. 방문할 때 무료 카운터 서비스(<code>abacus.jasoncameron.dev</code>)에 접속 횟수 1을 더하는 요청을 보내고, Cloudflare Worker(<code>pi-country-stats.changgeunsong624-824.workers.dev</code>)에는 접속한 <strong>국가 코드만 +1</strong>로 집계합니다.</p>
+      <p class="en" lang="en">To understand how many people visit, the App counts <strong>anonymous visits only</strong>. On a visit it sends a request to a free counter service (<code>abacus.jasoncameron.dev</code>) that adds 1 to the total, and to a Cloudflare Worker (<code>pi-country-stats.changgeunsong624-824.workers.dev</code>) that adds 1 only to the visitor’s <strong>country code</strong>.</p>
+      <p class="ko"><strong>개인 IP 주소, 기기 정보, 브라우저 정보, 방문 기록은 저장하지 않습니다.</strong> 국가 정보는 요청을 처리하는 Cloudflare가 알려 주는 국가 코드(예: KR, US) 수준만 사용하며, 개인을 식별하는 데 쓰지 않습니다. 이 통계는 운영자만 볼 수 있는 비공개 화면에서 나라별 숫자로만 확인하며, 제3자에게 판매·제공하지 않습니다.</p>
+      <p class="en" lang="en"><strong>No personal IP address, device information, browser information, or visit history is stored.</strong> Country data is limited to the country code that Cloudflare provides while handling the request (e.g., KR, US) and is not used to identify anyone. The statistics are viewed only by the operator as numbers per country in a private screen and are never sold or shared with third parties.</p>
+    </section>
+
+    <section class="card" id="s5">
+      <h2><span class="num">05</span> 제3자 서비스 및 외부 링크 <span class="en-h" lang="en">Third-Party Services and External Links</span></h2>
+      <p class="ko">본 앱은 정적 웹사이트 호스팅을 위해 <strong>GitHub Pages(GitHub, Inc.)</strong>를, 익명 접속 통계를 위해 <strong>Cloudflare, Inc.</strong>와 <strong>abacus.jasoncameron.dev</strong>를 이용합니다. 이러한 서비스는 요청을 전달하는 과정에서 접속 IP 주소 등 기술적 정보를 일시적으로 처리할 수 있으나, 운영자는 그 정보를 수집·저장하지 않습니다. 각 서비스의 처리 방식은 해당 서비스의 개인정보처리방침을 따릅니다.</p>
+      <p class="en" lang="en">The App uses <strong>GitHub Pages (GitHub, Inc.)</strong> for static hosting and <strong>Cloudflare, Inc.</strong> and <strong>abacus.jasoncameron.dev</strong> for anonymous visit counts. These services may temporarily process technical data such as connection IP addresses while delivering requests, but the operator does not collect or store that data. Their handling is governed by their own privacy policies.</p>
+      <p class="ko">본 앱 안에는 다른 앱(예: 코리아투어)으로 이동하는 링크가 있습니다. 링크를 눌러 외부 사이트로 이동하면 그 사이트의 개인정보처리방침이 적용됩니다.</p>
+      <p class="en" lang="en">The App contains links to other services (for example, KoreaTour). Once you follow a link to an external site, that site’s own privacy policy applies.</p>
+    </section>
+
+    <section class="card" id="s6">
+      <h2><span class="num">06</span> 아동 이용자 <span class="en-h" lang="en">Children</span></h2>
+      <p class="ko">본 앱은 남녀노소 누구나 즐길 수 있는 착한 게임이며, 아동을 포함한 <strong>어떤 이용자에게서도 개인정보를 수집하지 않습니다.</strong> 부모님께서도 안심하고 아이와 함께 이용하실 수 있습니다.</p>
+      <p class="en" lang="en">The App is a friendly game for all ages and <strong>collects no personal information from anyone, including children.</strong> Parents can let their children play with confidence.</p>
+    </section>
+
+    <section class="card" id="s7">
+      <h2><span class="num">07</span> 보안 <span class="en-h" lang="en">Security</span></h2>
+      <p class="ko">본 앱은 회원 데이터베이스나 개인정보 저장 서버를 운영하지 않으므로, 수집된 개인정보가 유출될 위험이 없습니다. 사이트는 암호화된 연결(HTTPS)로 제공됩니다.</p>
+      <p class="en" lang="en">The App operates no member database and no server that stores personal information, so there is no collected personal data that could leak. The site is served over an encrypted connection (HTTPS).</p>
+    </section>
+
+    <section class="card" id="s8">
+      <h2><span class="num">08</span> 이용자의 권리 <span class="en-h" lang="en">Your Rights</span></h2>
+      <p class="ko">운영자는 개인정보를 수집하지 않으므로 열람·정정·삭제를 요청할 개인정보가 없습니다. 기기에 저장된 게임 기록은 브라우저 설정에서 사이트 데이터를 삭제하여 언제든 지울 수 있습니다. 그 밖에 궁금한 점은 아래 이메일로 문의해 주세요.</p>
+      <p class="en" lang="en">Because the operator collects no personal information, there is no personal data to access, correct, or delete. You can erase the game data on your device at any time by clearing site data in your browser settings. For any other question, please email us below.</p>
+    </section>
+
+    <section class="card" id="s9">
+      <h2><span class="num">09</span> 방침 변경 <span class="en-h" lang="en">Changes to This Policy</span></h2>
+      <p class="ko">본 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다. 중요한 변경은 시행 전에 미리 알려 드립니다.</p>
+      <p class="en" lang="en">If this policy changes, we will post the updated content and effective date on this page. Significant changes will be announced in advance before they take effect.</p>
+    </section>
+
+    <section class="card" id="s10">
+      <h2><span class="num">10</span> 문의처 <span class="en-h" lang="en">Contact Us</span></h2>
+      <div class="contact-box">
+        <p style="margin:0 0 4px" lang="ko"><strong>운영자</strong> Changgeun Song · <strong>이메일</strong> <a class="link" href="mailto:changgeunsong624@gmail.com">changgeunsong624@gmail.com</a></p>
+        <p style="margin:0;font-size:13.5px;color:var(--dim)" lang="en"><strong>Operator</strong> Changgeun Song · <strong>Email</strong> <a class="link" href="mailto:changgeunsong624@gmail.com">changgeunsong624@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Changgeun Song · 카피바라 우주 대작전 <span lang="en">Capybara Space Defense</span></p>
+    <p><a href="./">게임 홈 <span lang="en">Home</span></a> · <a href="terms.html">이용약관 <span lang="en">Terms of Service</span></a> · <a href="privacy.html" aria-current="page">개인정보처리방침 <span lang="en">Privacy Policy</span></a></p>
+  </footer>
+
+</div>
+</body>
+</html>
